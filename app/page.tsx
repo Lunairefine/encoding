@@ -70,7 +70,7 @@ export default function Page() {
   };
 
   return (
-    <div className="flex items-center justify-center min-h-screen bg-black p-6 text-white">
+    <div className="flex items-center justify-center min-h-screen bg-black mt-10 p-6 text-white">
 
       <div className="w-full max-w-2xl space-y-6">
 
